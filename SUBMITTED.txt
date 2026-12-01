@@ -1,0 +1,12 @@
+SUBMITTED
+submission: 01a22ffe-adb4-775e-add8-716844ca9da8
+competition: u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7
+title: Spill Notary
+commit: a9ac9ce8b93e134f41eafa137e71a1c1767f0666
+repo: https://github.com/shelbyxxx1/useless-invention-pitch-tank-entry
+source bundle: bundle:8699313e047f3ac96a4bb7beac33ec671795f019 (sha256 8571d9323e8c78ff9af1777845f2d7985d751071101fa467c2ce99515dc4cd18)
+transcripts bundle sha256: df6e1d149666207db5fc33db9fcf73287027e0f9edf5683ec265c3803887333c
+pitch: Invest in the Spill Notary: a coaster that traces water rings in permanent ink, because we believe temporary damage is a missed opportunity.
+submitted: 2026-12-01T05:05:49Z (12:05:49 WIB) — before round 1 cutoff 12:08:36 WIB
+owner view: stage checked, all server checks pass, dev grading under way
+result due: 2026-12-23
